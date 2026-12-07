@@ -1,3 +1,7 @@
+# v0.2.1.6
+
+- Support `postgresql-types-0.2` and `postgresql-types-algebra-0.4`
+
 # v0.2.1.5
 
 - Support `hasql-2.2`
